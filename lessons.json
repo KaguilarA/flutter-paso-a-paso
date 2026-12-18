@@ -1,0 +1,164 @@
+[
+  {
+    "number": 1,
+    "slug": "variables",
+    "folder": "leccion1_variables",
+    "source": "lib/example/leccion1_variables/_variables.dart",
+    "class_name": "VariablesDemo",
+    "title_es": "Variables en Dart",
+    "title_en": "Variables in Dart"
+  },
+  {
+    "number": 2,
+    "slug": "types",
+    "folder": "leccion2_types",
+    "source": "lib/example/leccion2_types/_types.dart",
+    "class_name": "TypesDemo",
+    "title_es": "Tipos de Dart",
+    "title_en": "Dart types"
+  },
+  {
+    "number": 3,
+    "slug": "functions",
+    "folder": "leccion3_functions",
+    "source": "lib/example/leccion3_functions/_functions.dart",
+    "class_name": "FunctionsDemo",
+    "title_es": "Funciones",
+    "title_en": "Functions"
+  },
+  {
+    "number": 4,
+    "slug": "control_flow",
+    "folder": "leccion4_control_flow",
+    "source": "lib/example/leccion4_control_flow/_control_flow.dart",
+    "class_name": "ControlFlowDemo",
+    "title_es": "Condiciones y colecciones",
+    "title_en": "Conditions and collections"
+  },
+  {
+    "number": 5,
+    "slug": "collections",
+    "folder": "leccion5_collections",
+    "source": "lib/example/leccion5_collections/_collections.dart",
+    "class_name": "CollectionsDemo",
+    "title_es": "Listas y mapas",
+    "title_en": "Lists and maps"
+  },
+  {
+    "number": 6,
+    "slug": "null_safety",
+    "folder": "leccion6_null_safety",
+    "source": "lib/example/leccion6_null_safety/_null_safety.dart",
+    "class_name": "NullSafetyDemo",
+    "title_es": "Null safety",
+    "title_en": "Null safety"
+  },
+  {
+    "number": 7,
+    "slug": "layouts",
+    "folder": "leccion7_layouts",
+    "source": "lib/example/leccion7_layouts/_layouts.dart",
+    "class_name": "LayoutsDemo",
+    "title_es": "Layouts y constraints",
+    "title_en": "Layouts and constraints"
+  },
+  {
+    "number": 8,
+    "slug": "theme",
+    "folder": "leccion8_theme",
+    "source": "lib/example/leccion8_theme/_theme.dart",
+    "class_name": "ThemeDemo",
+    "title_es": "Tema y estilos",
+    "title_en": "Theme and styles"
+  },
+  {
+    "number": 9,
+    "slug": "stateless",
+    "folder": "leccion9_stateless",
+    "source": "lib/example/leccion9_stateless/_stateless.dart",
+    "class_name": "StatelessDemo",
+    "title_es": "Widgets inmutables",
+    "title_en": "Immutable widgets"
+  },
+  {
+    "number": 10,
+    "slug": "stateful",
+    "folder": "leccion10_stateful",
+    "source": "lib/example/leccion10_stateful/_stateful.dart",
+    "class_name": "CounterDemo",
+    "title_es": "Estado local",
+    "title_en": "Local state"
+  },
+  {
+    "number": 11,
+    "slug": "forms",
+    "folder": "leccion11_forms",
+    "source": "lib/example/leccion11_forms/_forms.dart",
+    "class_name": "FormDemo",
+    "title_es": "Formularios y validación",
+    "title_en": "Forms and validation"
+  },
+  {
+    "number": 12,
+    "slug": "navigation",
+    "folder": "leccion12_navigation",
+    "source": "lib/example/leccion12_navigation/_navigation.dart",
+    "class_name": "NavigationDemo",
+    "title_es": "Navegación",
+    "title_en": "Navigation"
+  },
+  {
+    "number": 13,
+    "slug": "models",
+    "folder": "leccion13_models",
+    "source": "lib/example/leccion13_models/_models.dart",
+    "class_name": "ModelsDemo",
+    "title_es": "Modelos y datos",
+    "title_en": "Models and data"
+  },
+  {
+    "number": 14,
+    "slug": "async",
+    "folder": "leccion14_async",
+    "source": "lib/example/leccion14_async/_async.dart",
+    "class_name": "AsyncDemo",
+    "title_es": "Future y UI asíncrona",
+    "title_en": "Future and asynchronous UI"
+  },
+  {
+    "number": 15,
+    "slug": "lists",
+    "folder": "leccion15_lists",
+    "source": "lib/example/leccion15_lists/_lists.dart",
+    "class_name": "ListsDemo",
+    "title_es": "Listas y claves",
+    "title_en": "Lists and keys"
+  },
+  {
+    "number": 16,
+    "slug": "testing",
+    "folder": "leccion16_testing",
+    "source": "lib/example/leccion16_testing/_testing.dart",
+    "class_name": "TestingDemo",
+    "title_es": "Pruebas de widgets",
+    "title_en": "Widget tests"
+  },
+  {
+    "number": 17,
+    "slug": "areas",
+    "folder": "leccion17_areas",
+    "source": "lib/example/leccion17_areas/_areas.dart",
+    "class_name": "AreasDemo",
+    "title_es": "Áreas con formulario",
+    "title_en": "Areas with a form"
+  },
+  {
+    "number": 18,
+    "slug": "oop",
+    "folder": "leccion18_oop",
+    "source": "lib/example/leccion18_oop/_oop.dart",
+    "class_name": "OopDemo",
+    "title_es": "OOP y composición",
+    "title_en": "OOP and composition"
+  }
+]
